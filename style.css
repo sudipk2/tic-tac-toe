@@ -9,6 +9,9 @@ BODY{
 }
 .container{
     height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items : center;
 
 }
 .game{
@@ -18,10 +21,22 @@ BODY{
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 1.5vmin;
+
 }
 .box{
     height: 20vmin;
     width: 20vmin;
+    border-radius: 1rem;
+    border: none;
+    font-size:10vmin;
+    color:brown;
+}
+.reset{
+    height:20px;
+    width: 150px;
+    align-items:center;
     border-radius: 10px;
+    background-color:blue;
+    color: white;
+    border: 2px solid black;
 }
