@@ -1,0 +1,20 @@
+*{
+    MARGIN: 0;
+    PADDING: 0;
+}
+BODY{
+    background-color:rgb(44, 43, 43);
+    text-align: center;
+    color:white;
+}
+.container{
+    height: 70vh;
+
+}
+.game{
+    height: 60vmin;
+}
+.box{
+    height: 20vmin;
+    width: 20vmin;
+}
