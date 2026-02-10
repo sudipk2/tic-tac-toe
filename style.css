@@ -37,7 +37,26 @@ BODY{
     width: 150px;
     align-items:center;
     border-radius: 10px;
-    background-color:blue;
+    background-color:rgb(94, 94, 194);
     color: white;
     border: 2px solid black;
+}
+#new-button{
+    height:20px;
+    width: 150px;
+    align-items:center;
+    border-radius: 10px;
+    background-color:rgb(55, 55, 141);
+    color: rgb(255, 255, 255);
+   
+}
+.msg-container{
+    align-items:center;
+    border-radius: 10px;
+    font-size:50px;
+    color: rgb(42, 0, 0);
+    
+}
+.hide{
+    display:none;
 }
