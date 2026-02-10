@@ -30,6 +30,7 @@ BODY{
     border: none;
     font-size:10vmin;
     color:brown;
+    background-color:#ffff;
 }
 .reset{
     height:20px;
