@@ -13,8 +13,15 @@ BODY{
 }
 .game{
     height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
 }
 .box{
     height: 20vmin;
     width: 20vmin;
+    border-radius: 10px;
 }
